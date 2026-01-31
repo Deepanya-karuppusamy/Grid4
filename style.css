@@ -1,0 +1,196 @@
+body{
+    background-color: black;
+}
+.container{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+    height: 600px;
+    padding: 78px;
+}
+.bc{
+    background-color: aliceblue;
+}
+.div1{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 14px;
+    gap: 4px;
+}
+.item1{ background-color:red;}
+.item2{ background-color: orangered;}
+.item3{background-color:orange;}
+.item4{background-color: green;}
+.item5{background-color: olivedrab;}
+.item6{background-color:rgb(104, 165, 12);}
+.div2{
+    display: grid;
+    grid-template-areas: 'it1 it1 it2'
+                         'it3 it4 it2';
+    padding: 14px;
+    gap: 4px;
+}
+.it1{background-color: orangered;
+    grid-area: it1;
+}
+.it2{background-color:orange;
+    grid-area: it2;
+}
+.it3{background-color: green;
+    grid-area: it3;
+}
+.it4{background-color: olivedrab;
+    grid-area: it4;
+}
+.div3{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto auto auto;
+    padding: 14px;
+    gap: 4px;
+}
+.it5{background-color: orange;
+    grid-area:1/1/2/9;
+}
+.it6{background-color:green;
+    grid-area:2/1/span 2/span 2;
+}
+.it7{background-color:orangered;
+    grid-area: 2/3/span 2/span 6;
+}
+.it8{background-color: olivedrab;
+    grid-area:4/1/5/9;
+}
+.div4{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    padding: 14px;
+    gap: 4px;
+}
+.it9{background-color: rgb(227, 167, 55);
+    grid-area:1/1/3/4;
+}
+.it10{background-color:orangered;
+    grid-area:1/4/3/7;
+}
+.it11{background-color:green;
+    grid-area:3/1/span 3/span 2;
+}
+.it12{background-color: olivedrab;
+    grid-area:3/3/span 3/span 4;
+}
+.it13{background-color: orange;
+    grid-area:6/1/7/7;
+}
+.div5{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    padding: 14px;
+    gap: 4px;
+}
+.ic1{background-color: rgb(227, 167, 55);}
+.ic2{background-color:orangered;}
+.ic3{background-color:green;}
+.ic4{background-color: olivedrab;}
+.ic5{background-color: orange;}
+.ic6{background-color:red;}
+.ic7{background-color: orangered;}
+.ic8{background-color:orange;}
+.ic9{background-color: olivedrab;}
+.ic10{background-color:green;}
+.ic11{background-color:rgb(104, 165, 12);}
+.ic12{background-color: rgb(227, 167, 55);}
+.ic13{background-color:green;}
+.ic14{background-color: olivedrab;}
+.ic15{background-color:orangered;}
+.ic16{background-color: orange;}
+.ic17{background-color:red;}
+.ic18{background-color:rgb(104, 165, 12);}
+.div6{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    padding: 14px;
+    gap: 4px;
+}
+.is1{background-color:orangered;
+    grid-area: 1/1/2/3;
+}
+.is2{background-color:green;}
+.is3{background-color: rgb(227, 167, 55);}
+.is4{background-color: rgb(223, 91, 34);}
+.is5{background-color:olive;}
+.is6{background-color:rgb(7, 174, 66);}
+.is7{background-color:aliceblue;}
+.is8{background-color:orange;
+    grid-area: 3/1/span 2/span 2;
+}
+.is9{background-color: olivedrab;}
+.is10{background-color:orangered;}
+.is11{background-color:rgb(104, 165, 12);}
+.is12{background-color:aliceblue;}
+.is13{background-color:green;
+    grid-area: 5/1/6/4;
+}
+.is14{background-color: orange;}
+.div7{
+    display: grid;
+    grid-template-columns: auto auto ;
+    padding: 14px;
+    gap: 4px;
+}
+.is08{background-color:orange;}
+.is09{background-color: olivedrab;}
+.is010{background-color:orangered;
+    grid-area: 2/1/5/2;
+}
+.is011{
+    background-color:green;
+    grid-area: 2/2/5/3;
+    display: grid;
+    grid-template-columns: auto auto ;
+    padding: 10px;
+    gap: 4px;
+}
+.ku1{
+    background-color:rgb(104, 165, 12);
+    grid-area: 1/1/2/3;
+}
+.ku2{background-color:rgb(7, 174, 66);}
+.ku3{background-color: rgb(227, 167, 55);}
+.div8{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    padding: 14px;
+    gap: 4px;
+}
+.id1{background-color: rgb(227, 167, 55);}
+.id2{background-color:orangered;}
+.id3{background-color:green;}
+.id4{background-color: olivedrab;}
+.id5{background-color: orange;}
+.id6{background-color:red;}
+.id7{background-color: orangered;}
+.id8{
+    background-color:orange;
+    grid-area: 2/3/3/span 3;
+}
+.id9{
+    background-color: olivedrab;
+    grid-area: 3/1/4/span 5;
+}
+.div9{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 14px;
+    gap: 4px;
+}
+.item7{background-color:orange;
+    grid-area: 1/1/2/4;
+}
+.item8{background-color:green;
+    grid-area: 2/1/4/2;
+}
+.item9{background-color:olive;
+    grid-area:2/2/3/4;
+}
+.item10{background-color:orangered;}
+.item11{background-color:orange;}
